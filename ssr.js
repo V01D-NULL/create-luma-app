@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 const { createFile } = require("./utils.js");
 const { execSync } = require("child_process");
 

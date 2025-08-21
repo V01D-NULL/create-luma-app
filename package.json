@@ -1,0 +1,20 @@
+{
+  "name": "create-luma-app",
+  "version": "2.0.2",
+  "description": "",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/V01D-NULL/create-luma-app.git"
+  },
+  "bin": {
+    "create-luma-app": "index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/V01D-NULL/create-luma-app/issues"
+  },
+  "homepage": "https://github.com/V01D-NULL/create-luma-app#readme"
+}
